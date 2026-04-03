@@ -1,0 +1,22 @@
+# Binaries
+goredis
+goredis.exe
+
+# RDB snapshot (don't commit local data)
+*.rdb
+*.rdb.tmp
+
+# Go build cache
+/vendor/
+
+# Test output
+*.test
+*.out
+
+# macOS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+*.swp
